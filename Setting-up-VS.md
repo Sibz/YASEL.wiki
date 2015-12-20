@@ -4,7 +4,7 @@ Once you have installed visual studio and are ready to go, download (or use GIT 
 
 First you need to check the references are pointing to the correct files in your game folder:
 
-#####1) Right Click References:
+#####1) Right Click References.
 
 #####2) Click Browse, and go to you SpaceEngineers Bin folder 
 (usually C:\Program Files (x86)\Steam\SteamApps\common\SpaceEngineers\Bin)
