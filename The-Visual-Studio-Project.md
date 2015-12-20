@@ -25,3 +25,7 @@ For an example see [Example Program](https://github.com/Sibz/YASEL/wiki/Example-
 ##### Include Files
 * Include files can be named anything and put anywhere, again namespace must be the file name
 * Can only include classes, A C# constraint, only classes can be contained within a namespace
+
+##### Extension Files
+* Can include files to be extension methods
+* Name the namespace and class the same as filename, and append the work Extensions
